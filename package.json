@@ -1,0 +1,15 @@
+{
+  "name": "creatorflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CreatorFlow — a local-first content planning workspace for short-form creators. Plain HTML, CSS and vanilla JavaScript.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}
